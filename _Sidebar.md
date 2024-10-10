@@ -3,9 +3,7 @@
 ### Art
 
 ### Design
-* [GDD](https://github.com/charlesDouc/GBJAM-12/wiki/GDD)
-    * [Inputs](https://github.com/charlesDouc/GBJAM-12/wiki/Inputs)
-    * [Stealth](https://github.com/charlesDouc/GBJAM-12/wiki/Stealth-Mechanic)
+* [GDD](https://github.com/charlesDouc/Cosmorror-3/wiki/GDD)
 
 ### Development
 * [Git](https://github.com/charlesDouc/Cosmorror-3/wiki/Git)
