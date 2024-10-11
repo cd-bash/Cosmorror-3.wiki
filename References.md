@@ -13,3 +13,6 @@ Don't get me wrong, I enjoy all of them and ask for more. Now, what about the Lo
 > One night, Zann's music reaches a crescendo, and the student, staring out the window in hopes of seeing the normal world outside, instead stares into an infinite abyss. The window shatters, and an unnatural wind sweeps through the room, carrying away all of Zann's music notes into the darkness, despite the student's attempts at catching them. Fleeing the house after he finds Zann seemingly dead despite his body still playing the cello, the student escapes not just the house but the neighborhood entirely. 
 >
 >Years later, he writes down his accounts, and tells that he has never been able to find Rue d'Auseil again, as it does not appear on any maps, and no one else seem ever have heard of it.
+
+### Dagon
+
