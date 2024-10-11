@@ -16,3 +16,5 @@ Don't get me wrong, I enjoy all of them and ask for more. Now, what about the Lo
 
 ### Dagon
 
+>The story began with an unknown narrator telling the story of his abduction by the German sea-raiders. Later on, the protagonist continues the story of his successful escape in a small boat from these sea-raiders. After being lost for days in the sea, the man became haunted by his dreams, nightmares, and delusions.
+
