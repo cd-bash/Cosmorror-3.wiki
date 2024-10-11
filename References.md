@@ -40,6 +40,8 @@ Don't get me wrong, I enjoy all of them and ask for more. Now, what about the Lo
 
 # Inspirations
 
-A few inspirations in terms of style I want to explore. Since we don't have a dedicated artist on this project, we need to be efficient with our visuals without being taking too many resources. 
+A few inspirations in terms of style we want to explore. Since we don’t have a dedicated artist on this project, we need to be efficient with our visual choices without being taking too many resources.
 
-
+Playing with huge font screens and minimalist high-speed beats. Sparked from what can be found in the following pieces:
+- [The Substance Trailer](https://www.youtube.com/watch?v=LNlrGhBpYjc&ab_channel=MUBI)
+- [Alan Wake 2 Opening Sequence](https://youtu.be/8N2wKBdK7vk?si=HLRfrsovGy10cujh&t=347)
