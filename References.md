@@ -38,6 +38,8 @@ Don't get me wrong, I enjoy all of them and ask for more. Now, what about the Lo
 >
 >Pierce returns to the farmstead shortly after with six other men, including a doctor, who begin examining Nahum's remains. They discover Merwin and Zenas' eroding skeletons at the bottom of the well, as well as remnants of several other creatures. As they reflect upon their discoveries in the house, a light begins to emit from the well that eventually transforms into the "colour" and begins pouring out, spreading over everything nearby. The men flee the house just as the horror blights the land and then shoots toward the sky. Pierce alone turns back after the "colour" has gone and witnesses a small part of it try to follow the rest, only to fail and return to the well. The knowledge that part of the alien still resides on earth is sufficient to alter his mental state. When some of the men return the following day, there is nothing remaining but a dead horse and acres of gray dust, and the surrounding area is quickly abandoned by all of its remaining residents.
 
+# Inspirations
 
+A few inspirations in terms of style I want to explore. Since we don't have a dedicated artist on this project, we need to be efficient with our visuals without being taking too many resources. 
 
 
