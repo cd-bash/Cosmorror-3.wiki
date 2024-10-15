@@ -1,6 +1,6 @@
 ###### In this section
 
-*[Core Mechanics](#core-mechanics)
+* [Core Mechanics](#core-mechanics)
 
 ---
 
