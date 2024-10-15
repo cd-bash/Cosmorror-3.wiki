@@ -1,6 +1,7 @@
 ###### In this section
 
 * [Core Mechanics](#core-mechanics)
+* [Timed Challenges](#time-challenges)
 
 ---
 
@@ -34,3 +35,5 @@ The player navigates in first-person, a fast-paced world filled with cosmic horr
 * **Warnings**: The game warns players about playing the game. That it can have consequences on their lives or even the world as they know it. This is, of course, only to increase the Lovecraftian themes.
 * **Escape**: After each life lost, the game offers to the player to quit while they still can. 
 * **Player name**: The game attributes a number to players. Suggesting that many other players try the game before but didn’t succeed.
+
+# Timed Challenges
