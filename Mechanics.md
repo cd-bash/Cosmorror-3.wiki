@@ -1,3 +1,9 @@
+###### In this section
+
+*[Core Mechanics](#core-mechanics)
+
+---
+
 # Core Mechanics
 
 The player navigates in first-person, a fast-paced world filled with cosmic horrors. They must manage their _sanity_ while completing timed challenges within portals to progress.
