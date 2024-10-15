@@ -3,7 +3,7 @@
 ### Art
 
 ### Design
-* [GDD](https://github.com/charlesDouc/Cosmorror-3/wiki/GDD)
+* [Mechanics](https://github.com/charlesDouc/Cosmorror-3/wiki/GDD)
 * [References](https://github.com/charlesDouc/Cosmorror-3/wiki/References)
 
 ### Development
