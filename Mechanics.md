@@ -35,3 +35,6 @@ The player navigates in first-person, a fast-paced world filled with cosmic horr
 * **Player name**: The game attributes a number to players. Suggesting that many other players try the game before but didn’t succeed.
 
 # Timed Challenges
+
+Timed challenges are level that is accessible through the portal door. They’re varied and randomized to make the experience unpredictable. Challenges come in different types, each with specific objectives. The difficult part of these challenges are the time allowed to complete them as well as any alterations impacted by the player’s total remaining lives. 
+
