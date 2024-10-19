@@ -1,7 +1,7 @@
 ###### In this section
 
 * [Core Mechanics](#core-mechanics)
-* [Timed Challenges](#time-challenges)
+* [Timed Challenges](#timed-challenges)
 
 # Core Mechanics
 
@@ -37,4 +37,6 @@ The player navigates in first-person, a fast-paced world filled with cosmic horr
 # Timed Challenges
 
 Timed challenges are level that is accessible through the portal door. They’re varied and randomized to make the experience unpredictable. Challenges come in different types, each with specific objectives. The difficult part of these challenges are the time allowed to complete them as well as any alterations impacted by the player’s total remaining lives. 
+
+
 
